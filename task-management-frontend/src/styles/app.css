@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Segoe UI, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+.navbar {
+  background: #111827;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #60a5fa;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  color: white;
+}
+
+.btn-primary {
+  background: #2563eb;
+}
+
+.btn-edit {
+  background: #16a34a;
+}
+
+.btn-warning {
+  background: #ca8a04;
+}
+
+.btn-danger {
+  background: #dc2626;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e293b;
+}
+
+th {
+  background: #334155;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background: #273549;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+.navbar {
+  background: #121212;
+  padding: 20px 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #4f8cff;
+}
+
+.card {
+  background: rgb(1, 43, 70);
+  border-radius: 15px;
+  padding: 25px;
+
+  box-shadow:
+  0 4px 15px rgba(0,0,0,.15);
+}
+
+input,
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-edit {
+  background: #f59e0b;
+  color: white;
+}
+
+.btn-warning {
+  background: #dc2626;
+  color: white;
+}
+
+.btn-danger {
+  background: #7f1d1d;
+  color: white;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: .9;
+}

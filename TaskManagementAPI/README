@@ -1,0 +1,88 @@
+# Task Management API
+
+## Description
+
+Task Management API developed with .NET 8, Entity Framework Core and SQL Server.
+
+The application allows managing users and tasks through a REST API.
+
+## Technologies
+
+* .NET 8
+* ASP.NET Core Web API
+* Entity Framework Core
+* SQL Server
+* Swagger
+
+## Architecture
+
+The project follows a layered architecture:
+
+* Controllers
+* Services
+* DTOs
+* Data Access Layer
+* Middleware
+
+## Features
+
+### Users
+
+* Create User
+* Update User
+* Delete User
+* Deactivate User
+* Get User List
+* Get User Detail
+
+### Tasks
+
+* Create Task
+* Update Task
+* Delete Task
+* Get Task List
+* Get Task Detail
+* Change Status
+
+### Filters
+
+* Filter by Status
+* Filter by Priority
+
+### Sorting
+
+* DueDate
+* CreatedAt
+* Priority
+
+### Pagination
+
+* Page
+* PageSize
+
+## Status Rules
+
+Allowed transitions:
+
+* Pending → InProgress
+* Pending → Cancelled
+* InProgress → Completed
+* InProgress → Cancelled
+
+Completed and Cancelled tasks cannot be modified.
+
+## Run Project
+
+1. Configure SQL Server connection string.
+2. Run migrations.
+3. Execute:
+
+dotnet run
+
+4. Open Swagger:
+
+[https://localhost:xxxx/swagger](https://localhost:xxxx/swagger)
+
+## Author
+
+Christian Beyer

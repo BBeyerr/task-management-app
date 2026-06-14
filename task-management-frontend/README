@@ -1,0 +1,68 @@
+## Features
+
+### Users
+
+- Create User
+- Get Users
+- Get User By Id
+- Update User
+- Deactivate User
+- Delete User
+
+### Tasks
+
+- Create Task
+- Get Tasks
+- Get Task By Id
+- Update Task
+- Update Task Status
+- Delete Task
+
+### Filters
+
+- Status
+- Priority
+- Due Date
+- Pagination
+
+## Technologies
+
+Backend:
+- ASP.NET Core 9
+- Entity Framework Core
+- SQL Server
+- Swagger
+
+Frontend:
+- React
+- Vite
+- Axios
+- React Router
+
+## Run Backend
+
+dotnet restore
+
+dotnet build
+
+dotnet run
+
+## Run Frontend
+
+npm install
+
+npm run dev
+
+## Screenshots
+
+### Users
+
+![Users](README-assets/users.png)
+
+### Tasks
+
+![Tasks](README-assets/tasks.png)
+
+### Swagger
+
+![Swagger](README-assets/swagger.png)
